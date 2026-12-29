@@ -12,6 +12,7 @@ other people can use. Each one is small, says plainly what it does not do, and h
 
 - [godot-gamepad-glyphs](https://github.com/jeffrey-nz/godot-gamepad-glyphs): controller button prompts drawn in code, no texture pack ([Asset Library](https://godotengine.org/asset-library/asset/5688))
 - [godot-safe-saves](https://github.com/jeffrey-nz/godot-safe-saves): save files that survive a crash in the middle of a write
+- [godot-touch-controls](https://github.com/jeffrey-nz/godot-touch-controls): a floating stick and buttons for phones, sized in centimetres, that let go when a finger vanishes
 - [godot-project-gates](https://github.com/jeffrey-nz/godot-project-gates): find the missing files and wrong-case paths before your players do
 - [unity-to-godot-port-kit](https://github.com/jeffrey-nz/unity-to-godot-port-kit): move a shipped Unity game to Godot and keep its players' saves
 
@@ -23,6 +24,7 @@ other people can use. Each one is small, says plainly what it does not do, and h
 
 - [guitar-fingering](https://github.com/jeffrey-nz/guitar-fingering): string, fret and finger for a whole guitar piece
 - [lilypond-pdf-reader](https://github.com/jeffrey-nz/lilypond-pdf-reader): read the notes out of a LilyPond PDF exactly
+- [vexflow-engraving-check](https://github.com/jeffrey-nz/vexflow-engraving-check): find hidden ties, floating beams and slurs that cut through a beam in VexFlow's output
 - [vexflow-embellish](https://github.com/jeffrey-nz/vexflow-embellish): grace notes and ornaments for VexFlow
 - [music-core](https://github.com/jeffrey-nz/music-core): pitch, key signatures and note values
 

@@ -14,6 +14,7 @@ other people can use. Each one is small, says plainly what it does not do, and h
 - [godot-safe-saves](https://github.com/jeffrey-nz/godot-safe-saves): save files that survive a crash in the middle of a write
 - [godot-touch-controls](https://github.com/jeffrey-nz/godot-touch-controls): a floating stick and buttons for phones, sized in centimetres, that let go when a finger vanishes
 - [godot-project-gates](https://github.com/jeffrey-nz/godot-project-gates): find the missing files and wrong-case paths before your players do
+- [godot-web-check](https://github.com/jeffrey-nz/godot-web-check): play a web export in a real browser and find out what is broken before your players do
 - [unity-to-godot-port-kit](https://github.com/jeffrey-nz/unity-to-godot-port-kit): move a shipped Unity game to Godot and keep its players' saves
 
 **Unity and C#**

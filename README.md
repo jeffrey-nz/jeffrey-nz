@@ -37,6 +37,15 @@ other people can use. Each one is small, says plainly what it does not do, and h
 
 - [chrome-tab-driver](https://github.com/jeffrey-nz/chrome-tab-driver), [mac-app-driver](https://github.com/jeffrey-nz/mac-app-driver), [device-lease](https://github.com/jeffrey-nz/device-lease), [screenshot-stitcher](https://github.com/jeffrey-nz/screenshot-stitcher)
 
+**Command-line scripts**
+
+- [help-guard](https://github.com/jeffrey-nz/help-guard): make `--help` describe a Node script instead of running it
+- [publish-pace](https://github.com/jeffrey-nz/publish-pace): stop your own scripts from publishing too much, too fast
+
+**In the browser**
+
+- [screenshot-colours](https://github.com/jeffrey-nz/screenshot-colours): paste a screenshot, get the colour codes; nothing is uploaded ([open it](https://jeffrey-nz.github.io/screenshot-colours/))
+
 ### Help wanted
 
 Something it gets wrong is the best thing you can send me. If you would like to write code, there are
